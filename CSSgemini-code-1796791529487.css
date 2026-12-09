@@ -1,0 +1,62 @@
+/* ============================================================================
+ * EPF SUITE — FEUILLE DE STYLE COMPLÉMENTAIRE (style.css)
+ * Palette officielle :
+ * - Bleu marine profond : #0A1F44
+ * - Doré prestige       : #C9A227
+ * - Blanc pur           : #FFFFFF
+ * - Neutre clair        : #F8FAFC
+ * ============================================================================ */
+
+:root {
+  --epf-navy: #0A1F44;
+  --epf-navy-light: #13326b;
+  --epf-gold: #C9A227;
+  --epf-white: #FFFFFF;
+  --epf-neutral: #F8FAFC;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--epf-neutral);
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+}
+
+/* Barre de défilement discrète pour la messagerie et les blocs techniques */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Utilitaires d'affichage des badges et cartes */
+.epf-card {
+  background-color: var(--epf-white);
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.epf-badge-gold {
+  background-color: var(--epf-navy);
+  color: var(--epf-gold);
+}

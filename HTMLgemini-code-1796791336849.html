@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPF SUITE — EXPERTISE PRO FORMA • Ingénierie &amp; Conseil (Côte d'Ivoire)</title>
+  <meta name="theme-color" content="#0A1F44" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            epfNavy: '#0A1F44',
+            epfGold: '#C9A227',
+            epfLight: '#F8FAFC',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Styles personnalisés -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- React 18, ReactDOM 18 & Babel Standalone -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased">
+  <div id="root"></div>
+
+  <!-- Application React EPF SUITE -->
+  <script type="text/babel" data-presets="react" src="script.js"></script>
+</body>
+</html>
