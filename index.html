@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EPF SUITE — EXPERTISE PRO FORMA • Ingénierie &amp; Conseil (Côte d'Ivoire)</title>
+  <meta name="description" content="EXPERTISE PRO FORMA : Conseil en Management, Finance-Comptabilité, Ingénierie de Formation et Agro-Pastorale en Côte d'Ivoire." />
   <meta name="theme-color" content="#0A1F44" />
 
-  <!-- Tailwind CSS via CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -22,7 +23,7 @@
     };
   </script>
 
-  <!-- Styles personnalisés -->
+  <!-- Feuille de style externe -->
   <link rel="stylesheet" href="style.css" />
 
   <!-- React 18, ReactDOM 18 & Babel Standalone -->
@@ -31,9 +32,333 @@
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 antialiased">
-  <div id="root"></div>
 
-  <!-- Application React EPF SUITE -->
+  <!-- 1. HEADER INSTITUTIONNEL -->
+  <header id="top-header" class="sticky top-0 z-40 bg-[#0A1F44] text-white border-b border-[#C9A227]/30 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#hero" class="flex items-center gap-3 text-left">
+        <div class="w-10 h-10 rounded-xl bg-[#C9A227] text-[#0A1F44] font-black flex items-center justify-center text-sm shadow">
+          EPF
+        </div>
+        <div>
+          <div class="font-extrabold tracking-wide text-sm md:text-base flex items-center gap-2">
+            <span>EPF SUITE</span>
+            <span class="text-[10px] uppercase px-2 py-0.5 rounded bg-white/10 text-[#C9A227] font-semibold">
+              PWA • CI
+            </span>
+          </div>
+          <div class="text-[11px] text-slate-300 hidden sm:block">
+            EXPERTISE PRO FORMA • Ingénierie &amp; Conseil
+          </div>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-5 text-xs lg:text-sm font-medium">
+        <a href="#hero" class="text-slate-200 hover:text-[#C9A227] transition">Accueil</a>
+        <a href="#services" class="text-slate-200 hover:text-[#C9A227] transition">Services</a>
+        <a href="#realisations" class="text-slate-200 hover:text-[#C9A227] transition">Réalisations</a>
+        <a href="#formulaire-devis" class="px-4 py-2 rounded-lg bg-[#C9A227] text-[#0A1F44] font-bold hover:bg-amber-400 transition">
+          Demander un Devis
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL STATIQUE + CONTENEUR INTERACTIF REACT (#root) -->
+  <main id="main-content" class="flex-1">
+
+    <!-- 2. HERO -->
+    <section id="hero" class="bg-gradient-to-br from-[#0A1F44] via-[#0E2A5C] to-[#0A1F44] text-white py-16 md:py-24 px-4">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-[#C9A227]/50 text-xs font-semibold text-[#C9A227]">
+            <span>EXPERTISE PRO FORMA • CÔTE D’IVOIRE</span>
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-black leading-tight tracking-tight">
+            Conseiller, Former, Accompagner, <span class="text-[#C9A227]">Bâtir ensemble</span>
+          </h1>
+          <p class="text-slate-200 text-base md:text-lg max-w-2xl leading-relaxed">
+            Cabinet pluridisciplinaire dédié à la structuration des organisations, à l’ingénierie financière et de formation, et au développement agropastoral en Côte d’Ivoire. Chaque mission fait l’objet d’un cadrage sur mesure et d’un devis personnalisé.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a
+              href="#formulaire-devis"
+              class="px-6 py-3.5 rounded-xl bg-[#C9A227] text-[#0A1F44] font-extrabold text-sm hover:bg-amber-400 transition shadow-lg"
+            >
+              Demander un devis personnalisé
+            </a>
+            <a
+              href="#services"
+              class="px-6 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white font-semibold text-sm hover:bg-white/15 transition"
+            >
+              Découvrir nos domaines &amp; offres
+            </a>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-5 bg-white/5 backdrop-blur border border-white/15 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between border-b border-white/10 pb-3">
+            <span class="text-xs uppercase tracking-wider text-[#C9A227] font-bold">
+              Ingénierie de Service EPF
+            </span>
+            <span class="text-xs text-slate-300">Réponse sous 24h</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li>• Devis calibrés selon votre périmètre réel (aucun tarif standardisé affiché en ligne).</li>
+            <li>• Suivi des jalons, livrables PDF et règlements Mobile Money (Wave, Orange Money, MTN MoMo).</li>
+            <li>• Présence terrain à Yamoussoukro, Abidjan, Bouaké, Korhogo et sur l’ensemble du territoire.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES (4 DOMAINES D'EXPERTISE & 4 OFFRES PHARES SUR DEVIS) -->
+    <section id="services" class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 space-y-14">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#C9A227]">Pôles de compétence</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0A1F44] mt-1">
+          Nos 4 Domaines d’Expertise
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-[#0A1F44]">Conseil en Management</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Structuration organisationnelle, gouvernance, stratégie d’entreprise, conduite du changement et optimisation des processus opérationnels.
+            </p>
+            <ul class="mt-4 space-y-1.5 text-xs font-medium text-slate-700">
+              <li>• Plan stratégique &amp; Gouvernance</li>
+              <li>• Organisation &amp; Fiches de poste</li>
+              <li>• Performance opérationnelle</li>
+            </ul>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-[#0A1F44]">Finance-Comptabilité</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Audit comptable et financier, contrôle de gestion, élaboration de business plans bancables, restructuration financière et conformité SYSCOHADA.
+            </p>
+            <ul class="mt-4 space-y-1.5 text-xs font-medium text-slate-700">
+              <li>• Audit &amp; Révision SYSCOHADA</li>
+              <li>• Business Plan &amp; Levée de fonds</li>
+              <li>• Contrôle de gestion &amp; Trésorerie</li>
+            </ul>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-[#0A1F44]">Ingénierie de Formation</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Diagnostic des compétences, conception de plans de formation sur mesure, séminaires exécutifs et renforcement des capacités des équipes.
+            </p>
+            <ul class="mt-4 space-y-1.5 text-xs font-medium text-slate-700">
+              <li>• Plan de formation annuel</li>
+              <li>• Séminaires &amp; Coaching dirigeant</li>
+              <li>• Ingénierie pédagogique</li>
+            </ul>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-[#0A1F44]">Agro-Pastorale</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Études de faisabilité agricole et d’élevage, structuration de coopératives, chaînes de valeur agro-industrielles et gestion d’exploitations.
+            </p>
+            <ul class="mt-4 space-y-1.5 text-xs font-medium text-slate-700">
+              <li>• Faisabilité agro-industrielle</li>
+              <li>• Structuration de coopératives</li>
+              <li>• Pilotage d’exploitation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#C9A227]">Formats d’intervention</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0A1F44] mt-1">
+              Nos 4 Offres Phares (Sur Devis)
+            </h2>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#0A1F44] text-[#C9A227]">
+            Devis personnalisé après cadrage
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0A1F44] text-[#C9A227] mb-3">
+                Intervention Rapide
+              </span>
+              <h3 class="text-base font-extrabold text-[#0A1F44] mb-2">Diagnostic Express 48h</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Immersion ciblée de 48 heures pour identifier les goulots d’étranglement critiques et livrer une feuille de route priorisée.
+              </p>
+            </div>
+            <a href="#formulaire-devis" class="text-xs font-bold text-[#0A1F44] hover:text-[#C9A227]">
+              Solliciter un devis →
+            </a>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0A1F44] text-[#C9A227] mb-3">
+                Capital Humain
+              </span>
+              <h3 class="text-base font-extrabold text-[#0A1F44] mb-2">Pack RH</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Structuration complète de la fonction Ressources Humaines : organigramme, référentiel des emplois, grille d’évaluation et procédures.
+              </p>
+            </div>
+            <a href="#formulaire-devis" class="text-xs font-bold text-[#0A1F44] hover:text-[#C9A227]">
+              Solliciter un devis →
+            </a>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0A1F44] text-[#C9A227] mb-3">
+                Décision &amp; Projet
+              </span>
+              <h3 class="text-base font-extrabold text-[#0A1F44] mb-2">Étude de cas</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Analyse approfondie de faisabilité économique, financière ou technique pour sécuriser vos investissements et extensions en Côte d’Ivoire.
+              </p>
+            </div>
+            <a href="#formulaire-devis" class="text-xs font-bold text-[#0A1F44] hover:text-[#C9A227]">
+              Solliciter un devis →
+            </a>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0A1F44] text-[#C9A227] mb-3">
+                Contrôle &amp; Sécurité
+              </span>
+              <h3 class="text-base font-extrabold text-[#0A1F44] mb-2">Audit Flash</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Revue ciblée de vos procédures comptables, financières, administratives ou opérationnelles pour sécuriser vos opérations.
+              </p>
+            </div>
+            <a href="#formulaire-devis" class="text-xs font-bold text-[#0A1F44] hover:text-[#C9A227]">
+              Solliciter un devis →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RÉALISATIONS & GOUVERNANCE -->
+    <section id="realisations" class="bg-white border-y border-slate-200 py-16 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#C9A227]">Expérience terrain &amp; Gouvernance</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0A1F44] mt-1">
+            Réalisations &amp; Associés Fondateurs
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-5">
+            <div class="text-xs font-mono font-bold text-[#C9A227]">EPF-2026-001 • YAMOUSSOUKRO</div>
+            <h3 class="text-base font-bold text-[#0A1F44] mt-1">Coopérative Agro-Vivrière du Bélier (CAVB)</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              Étude de faisabilité, structuration d’une unité semi-industrielle de transformation de manioc et formation des responsables de groupements.
+            </p>
+          </article>
+
+          <article class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-5">
+            <div class="text-xs font-mono font-bold text-[#C9A227]">EPF-2026-002 • ABIDJAN (VRIDI)</div>
+            <h3 class="text-base font-bold text-[#0A1F44] mt-1">Ivoire Logistique &amp; Transit SA</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              Audit Flash de conformité SYSCOHADA, revue des contrôles internes et mise en place du contrôle de gestion analytique par dossier transit.
+            </p>
+          </article>
+
+          <article class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-5">
+            <div class="text-xs font-mono font-bold text-[#C9A227]">GOUVERNANCE • 4 FONDATEURS</div>
+            <h3 class="text-base font-bold text-[#0A1F44] mt-1">Direction Pluridisciplinaire</h3>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              KOUASSI FREJUS (Conseiller Psychologue), Mme SOUMAHORO KOROTOUMOU (Éducateur Spécialisé), KONAN MATHURIN (Dr Sciences Agronomiques &amp; Génie Rural) et KOUAKOU MATHIAS (Expert Comptable).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FORMULAIRE DE DEMANDE DE DEVIS -->
+    <section id="formulaire-devis" class="max-w-4xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 md:p-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#C9A227]">Cadrage Sur Mesure (Sans tarif public)</span>
+        <h2 class="text-2xl font-extrabold text-[#0A1F44] mt-1">
+          Formulaire de Demande de Devis
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2 mb-6">
+          Renseignez votre besoin pour recevoir une proposition calibrée sous 24h (référence générée automatiquement).
+        </p>
+
+        <form id="devis-quick-form" action="#" method="post" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="entreprise-input" class="block text-xs font-bold text-slate-700 mb-1">Entreprise / Organisation *</label>
+              <input id="entreprise-input" name="entreprise" type="text" required placeholder="Ex: Société Ivoire Agro" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+            <div>
+              <label for="domaine-select" class="block text-xs font-bold text-slate-700 mb-1">Domaine d’expertise *</label>
+              <select id="domaine-select" name="domaine" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm">
+                <option value="Conseil en Management">Conseil en Management</option>
+                <option value="Finance-Comptabilité">Finance-Comptabilité</option>
+                <option value="Ingénierie de Formation">Ingénierie de Formation</option>
+                <option value="Agro-Pastorale">Agro-Pastorale</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="telephone-input" class="block text-xs font-bold text-slate-700 mb-1">Téléphone / WhatsApp *</label>
+              <input id="telephone-input" name="telephone" type="tel" required placeholder="+225 07 07 97 10 22" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+            <div>
+              <label for="email-input" class="block text-xs font-bold text-slate-700 mb-1">Email professionnel *</label>
+              <input id="email-input" name="email" type="email" required placeholder="contact@entreprise.ci" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label for="besoin-textarea" class="block text-xs font-bold text-slate-700 mb-1">Description du besoin &amp; résultat attendu *</label>
+            <textarea id="besoin-textarea" name="besoin" rows="3" required placeholder="Précisez vos objectifs, votre localisation et votre délai souhaité..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="px-6 py-3 rounded-xl bg-[#0A1F44] text-[#C9A227] font-extrabold text-sm hover:bg-[#13326b] transition"
+          >
+            Transmettre la demande de devis
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Point de montage de l'application React complète EPF SUITE -->
+    <div id="root"></div>
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer id="main-footer" class="bg-[#0A1F44] text-slate-300 border-t border-white/10 py-8 px-4 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <div class="font-extrabold text-white text-sm">EPF SUITE — EXPERTISE PRO FORMA</div>
+        <div class="text-slate-400 mt-1">
+          Yamoussoukro &amp; Abidjan (Côte d’Ivoire) • +225 07 07 97 10 22 / +225 07 57 79 14 14
+        </div>
+      </div>
+      <div class="text-slate-400">
+        Conseiller, Former, Accompagner, Bâtir ensemble • Tous droits réservés
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script principal de l'application -->
   <script type="text/babel" data-presets="react" src="script.js"></script>
 </body>
 </html>
