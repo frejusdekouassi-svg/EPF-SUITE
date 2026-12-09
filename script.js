@@ -1,29 +1,29 @@
-// EPF SUITE - Formulaire de devis vers WhatsApp
+// EPF SUITE - Quote form to WhatsApp
 document.addEventListener('DOMContentLoaded', function() {
   const form = document.querySelector('form');
   if (!form) return;
 
   form.addEventListener('submit', function(e) {
-    e.preventDefault(); // On bloque l'envoi vers GitHub qui cause l'erreur 405
+    e.preventDefault();
 
-    // On récupère les valeurs du formulaire
-    const nom = form.querySelector('[name="name"], [name="nom"], #name, #nom')?.value || '';
+    // Get form values
+    const name = form.querySelector('[name="name"], [name="nom"], #name, #nom')?.value || '';
     const email = form.querySelector('[name="email"], #email')?.value || '';
-    const telephone = form.querySelector('[name="phone"], [name="telephone"], #phone')?.value || '';
+    const phone = form.querySelector('[name="phone"], [name="telephone"], #phone')?.value || '';
     const service = form.querySelector('[name="service"], #service, select')?.value || '';
     const message = form.querySelector('[name="message"], #message, textarea')?.value || '';
 
-    // On construit le message WhatsApp
-    const texte = `Bonjour EPF SUITE, je souhaite demander un devis.\n\n` +
-      `Nom : ${nom}\n` +
+    // Build WhatsApp message in French for the client
+    const text = `Bonjour EPF SUITE, je souhaite demander un devis.\n\n` +
+      `Nom : ${name}\n` +
       `Email : ${email}\n` +
-      `Téléphone : ${telephone}\n` +
-      `Service demandé : ${service}\n` +
+      `Telephone : ${phone}\n` +
+      `Service demande : ${service}\n` +
       `Message : ${message}`;
 
-    const url = `https://wa.me/2250707971022?text=${encodeURIComponent(texte)}`;
+    const url = `https://wa.me/2250707971022?text=${encodeURIComponent(text)}`;
 
-    // On ouvre WhatsApp
+    // Open WhatsApp
     window.open(url, '_blank');
   });
 });
